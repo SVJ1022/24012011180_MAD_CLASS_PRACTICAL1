@@ -1,0 +1,21 @@
+fun main(){
+    print("Student Enrollment No.:")
+    val enno = readln().toInt()
+    print("Student's Name:")
+    val name = readln()
+    print("Student's Branch:")
+    val branch = readln()
+    print("Student's Class:")
+    val cla = readln()
+    print("Student's Batch:")
+    val batch = readln()
+    print("Student's College:")
+    val college = readln()
+    print("Student's University:")
+    val uni = readln()
+    print("Student's Age:")
+    val age = readln().toInt()
+
+    print("\n******** Student's Data **********\n")
+    print("Enrollment No.: $enno\nName: $name\nAge: $age\nBranch:$branch\nClass: $cla\nBatch: $batch\nCollege Name:$college\nUniversity Name: $uni")
+}

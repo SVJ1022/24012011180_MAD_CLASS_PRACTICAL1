@@ -240,16 +240,6 @@ Secondary: Product(String, Int)
 
 A parent class can also have **multiple secondary constructors**, provided their parameter signatures are different.
 
----
-
-# 📁 Updated / Added Files
-
-> Add the exact files modified or created during development.
-
-*
-*
-*
-*
 
 ---
 
